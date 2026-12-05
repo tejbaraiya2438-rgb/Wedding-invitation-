@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#f8e9df">
+    <meta name="description"
+        content="Wedding invitation of Ms. Minakshi Jethava and Mr. Rahul Shah.">
+
+    <title>Minakshi & Rahul | Wedding Invitation</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Main Invitation CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Intro CSS -->
+    <link rel="stylesheet" href="intro.css">
+    <link rel="stylesheet" href="preintro.css">
+    <!-- JavaScript -->
+    <script src="preintro.js" defer></script>
+    <script src="intro.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- =================================================
+         INTRO SCREEN
+         Lord Shree Ganesha + Pull Down Invitation Scroll
+         ================================================= -->
+
+    <section class="intro-screen" id="intro-screen">
+
+        <div class="intro-background"></div>
+
+        <div class="intro-content">
+
+            <p class="intro-top-text">
+                ॥ श्री गणेशाय नमः ॥
+            </p>
+
+            <h1 class="intro-heading">
+                शुभ विवाह
+            </h1>
+
+            <p class="intro-subtitle">
+                With the blessings of Lord Shree Ganesha
+            </p>
+
+            <!-- Invitation Scroll -->
+            <div class="scroll-scene">
+
+                <div class="scroll-decoration">
+
+                    <!-- Top Scroll Roller -->
+                    <div class="scroll-roller scroll-roller-top">
+                        <span></span>
+                    </div>
+
+                    <!-- Pullable Invitation Paper -->
+                    <div class="scroll-paper" id="scroll-paper">
+
+                        <div class="scroll-paper-content">
+
+                            <div class="ganesha-container">
+                                <img
+                                    src="images/ganesh.png"
+                                    alt="Lord Shree Ganesha"
+                                    class="ganesha-image">
+                            </div>
+
+                            <p class="ganesha-blessing">
+                                ॥ श्री गणेशाय नमः ॥
+                            </p>
+
+                            <div class="intro-ornament">
+                                ✦ ❖ ✦
+                            </div>
+
+                            <p class="invitation-label">
+                                You're Invited
+                            </p>
+
+                            <p class="intro-invitation-text">
+                                Together with our families,
+                                we joyfully invite you to celebrate
+                                the wedding of
+                            </p>
+
+                            <h2 class="intro-couple-names">
+                                Minakshi
+                                <span>&</span>
+                                Rahul
+                            </h2>
+
+                            <p class="intro-wedding-date">
+                                25 February 2027
+                            </p>
+
+                            <p class="intro-wedding-time">
+                                6:00 PM Onwards
+                            </p>
+
+                            <button
+                                type="button"
+                                class="open-invitation-button"
+                                id="open-invitation">
+                                Explore Invitation
+                                <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Bottom Scroll Roller / Pull Handle -->
+                    <button
+                        type="button"
+                        class="scroll-roller scroll-roller-bottom"
+                        id="pull-handle"
+                        aria-label="Pull down to open the wedding invitation">
+
+                        <span class="roller-handle"></span>
+
+                    </button>
+
+                </div>
+
+                <p class="pull-instruction" id="pull-instruction">
+                    Pull down to open the invitation
+                </p>
+
+            </div>
+
+            <p class="intro-footer-text">
+                A beautiful beginning to a lifetime of togetherness
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         MAIN WEDDING INVITATION
+         ================================================= -->
+
+    <main class="main-invitation" id="main-invitation">
+
+        <!-- HERO SECTION -->
+
+        <section class="hero-section">
+
+            <p class="hero-blessing">
+                ॥ श्री गणेशाय नमः ॥
+            </p>
+
+            <p class="hero-subtitle">
+                Together with our families
+            </p>
+
+            <div class="hero-ornament">
+                ✦ ❖ ✦
+            </div>
+
+            <p class="hero-description">
+                We joyfully invite you to celebrate the wedding of
+            </p>
+
+            <h1 class="couple-names">
+                <span>Minakshi</span>
+                <span class="name-ampersand">&</span>
+                <span>Rahul</span>
+            </h1>
+
+            <p class="hero-full-names">
+                Ms. Minakshi Jethava
+                <span>&</span>
+                Mr. Rahul Shah
+            </p>
+
+            <div class="hero-divider"></div>
+
+            <p class="wedding-date">
+                25 February 2027
+            </p>
+
+            <p class="wedding-time">
+                6:00 PM Onwards
+            </p>
+
+            <p class="hero-closing">
+                Your presence and blessings will make our special
+                occasion even more memorable.
+            </p>
+
+        </section>
+
+
+        <!-- FAMILY SECTION -->
+
+        <section class="family-section">
+
+            <div class="section-heading">
+                <p>Two Families, One Celebration</p>
+                <h2>Our Families</h2>
+            </div>
+
+            <!-- Bride First -->
+
+            <article class="family-card bride-family">
+
+                <div class="family-ornament">❖</div>
+
+                <p class="family-role">The Bride</p>
+
+                <h3>Minakshi Jethava</h3>
+
+                <div class="family-divider"></div>
+
+                <p class="family-relation">Daughter of</p>
+
+                <p class="family-parents">
+                    Mr. Ravji Jethava
+                    <span>&</span>
+                    Mrs. Laxmi Jethava
+                </p>
+
+            </article>
+
+            <!-- Groom Second -->
+
+            <article class="family-card groom-family">
+
+                <div class="family-ornament">❖</div>
+
+                <p class="family-role">The Groom</p>
+
+                <h3>Rahul Shah</h3>
+
+                <div class="family-divider"></div>
+
+                <p class="family-relation">Son of</p>
+
+                <p class="family-parents">
+                    Mr. Rajesh Shah
+                    <span>&</span>
+                    Mrs. Usha Shah
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- COUNTDOWN SECTION -->
+
+        <section class="countdown-section">
+
+            <p class="countdown-subtitle">
+                The Beautiful Day Is Approaching
+            </p>
+
+            <h2>Counting Down to Forever</h2>
+
+            <div class="countdown-container">
+
+                <div class="countdown-box">
+                    <span id="days">00</span>
+                    <p>Days</p>
+                </div>
+
+                <div class="countdown-box">
+                    <span id="hours">00</span>
+                    <p>Hours</p>
+                </div>
+
+                <div class="countdown-box">
+                    <span id="minutes">00</span>
+                    <p>Minutes</p>
+                </div>
+
+                <div class="countdown-box">
+                    <span id="seconds">00</span>
+                    <p>Seconds</p>
+                </div>
+
+            </div>
+
+            <p class="countdown-message">
+                The beautiful day is approaching!
+            </p>
+
+        </section>
+
+
+        <!-- WEDDING EVENTS -->
+
+        <section class="events-section">
+
+            <div class="section-heading">
+                <p>Celebrating Love & Togetherness</p>
+                <h2>Wedding Celebrations</h2>
+            </div>
+
+            <p class="section-description">
+                Join us for these beautiful moments filled with
+                happiness, traditions and blessings.
+            </p>
+
+
+            <!-- 24 FEBRUARY -->
+
+            <div class="event-day">
+
+                <p class="event-date-heading">
+                    24 February 2027
+                </p>
+
+                <!-- Ganesh Pooja -->
+
+                <article class="event-card">
+
+                    <div class="event-icon">ॐ</div>
+
+                    <h3>Ganesh Pooja</h3>
+
+                    <p class="event-time">
+                        9:30 AM
+                    </p>
+
+                    <p class="event-description">
+                        Beginning our celebrations with divine
+                        blessings.
+                    </p>
+
+                </article>
+
+
+                <!-- Haldi -->
+
+                <article class="event-card">
+
+                    <div class="event-icon">✿</div>
+
+                    <h3>Haldi Ceremony</h3>
+
+                    <p class="event-time">
+                        11:00 AM
+                    </p>
+
+                    <p class="event-location">
+                        Shantinath Vaibhav CHS,
+                        Hanuman Nagar
+                    </p>
+
+                    <p class="event-description">
+                        A colourful celebration filled with
+                        happiness and traditions.
+                    </p>
+
+                </article>
+
+
+                <!-- Sangeet -->
+
+                <article class="event-card">
+
+                    <div class="event-icon">♫</div>
+
+                    <h3>Sangeet</h3>
+
+                    <p class="event-time">
+                        8:00 PM
+                    </p>
+
+                    <p class="event-description">
+                        An evening of music, dance and celebration.
+                    </p>
+
+                </article>
+
+            </div>
+
+
+            <!-- 25 FEBRUARY -->
+
+            <div class="event-day">
+
+                <p class="event-date-heading">
+                    25 February 2027
+                </p>
+
+                <!-- Wedding -->
+
+                <article class="event-card featured-event">
+
+                    <div class="event-icon">♥</div>
+
+                    <h3>Wedding Ceremony</h3>
+
+                    <p class="event-time">
+                        6:00 PM Onwards
+                    </p>
+
+                    <p class="event-location">
+                        Shyam Banquet Hall,
+                        Nalasopara West
+                    </p>
+
+                    <p class="event-description">
+                        Witness the beautiful union of two hearts.
+                    </p>
+
+                </article>
+
+
+                <!-- Dinner -->
+
+                <article class="event-card">
+
+                    <div class="event-icon">✧</div>
+
+                    <h3>Dinner</h3>
+
+                    <p class="event-time">
+                        8:00 PM
+                    </p>
+
+                    <p class="event-description">
+                        Join us for a delightful wedding dinner.
+                    </p>
+
+                </article>
+
+
+                <!-- Reception -->
+
+                <article class="event-card">
+
+                    <div class="event-icon">❖</div>
+
+                    <h3>Reception</h3>
+
+                    <p class="event-time">
+                        9:00 PM Onwards
+                    </p>
+
+                    <p class="event-location">
+                        Shyam Banquet Hall,
+                        Nalasopara West
+                    </p>
+
+                    <p class="event-description">
+                        Celebrate this special beginning with us.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- VENUE SECTION -->
+
+        <section class="venue-section">
+
+            <div class="section-heading">
+                <p>Join Us in Our Celebration</p>
+                <h2>Wedding Venue</h2>
+            </div>
+
+            <article class="venue-card">
+
+                <div class="venue-icon">⌖</div>
+
+                <h3>Wedding & Reception</h3>
+
+                <p class="venue-name">
+                    Shyam Banquet Hall
+                </p>
+
+                <p class="venue-address">
+                    Nalasopara West
+                </p>
+
+            </article>
+
+
+            <article class="venue-card">
+
+                <div class="venue-icon">✿</div>
+
+                <h3>Haldi Ceremony</h3>
+
+                <p class="venue-name">
+                    Shantinath Vaibhav CHS
+                </p>
+
+                <p class="venue-address">
+                    Hanuman Nagar
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- CLOSING SECTION -->
+
+        <section class="closing-section">
+
+            <div class="closing-ornament">
+                ✿ ❖ ✿
+            </div>
+
+            <p class="closing-subtitle">
+                Two Families, One Celebration
+            </p>
+
+            <h2>With Love & Blessings</h2>
+
+            <div class="closing-couple-names">
+                <span>Minakshi</span>
+                <span>&</span>
+                <span>Rahul</span>
+            </div>
+
+            <p class="closing-message">
+                Your presence is the greatest gift we could ask for.
+                We look forward to celebrating this beautiful
+                beginning with you.
+            </p>
+
+            <p class="closing-date">
+                25 . 02 . 2027
+            </p>
+
+            <p class="marathi-closing">
+                ॥ शुभ मंगल परिणय ॥
+            </p>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="invitation-footer">
+
+            <p>With Love & Best Wishes</p>
+
+            <h2>Minakshi & Rahul</h2>
+
+            <p>25 February 2027</p>
+
+            <div class="footer-ornament">
+                ✦ ❖ ✦
+            </div>
+
+            <p class="footer-marathi">
+                ॥ शुभ मंगल परिणय ॥
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
+

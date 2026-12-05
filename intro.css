@@ -1,0 +1,312 @@
+/* =========================================
+   MINAKSHI & RAHUL
+   WEDDING INVITATION — INTRO SCREEN
+   Theme: Peach | Blush | Maroon | Gold
+   ========================================= */
+
+/* INTRO SCREEN */
+.intro-screen {
+    --intro-maroon: #76263d;
+    --intro-deep: #541b30;
+    --intro-gold: #bd9454;
+    --intro-light-gold: #e3c995;
+    --intro-cream: #fffaf2;
+    --intro-blush: #f8e3dc;
+
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    touch-action: pan-y;
+    padding: 24px 14px 40px;
+    color: var(--intro-maroon);
+    text-align: center;
+    background:
+        radial-gradient(ellipse at 15% 15%, #f6d8cc 0%, transparent 45%),
+        radial-gradient(ellipse at 85% 85%, #efd1c9 0%, transparent 45%),
+        linear-gradient(135deg, #fffaf2, #f9e9df 55%, #fff7ed);
+}
+.intro-screen .intro-background {
+    position: absolute;
+    inset: 0;
+    pointer-events: auto;
+    background:
+        radial-gradient(circle at center, transparent 45%, #c58e7130 100%);
+}
+
+.intro-screen .intro-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+    flex-shrink: 0;
+}
+
+/* INTRO HEADING */
+.intro-screen .intro-top-text {
+    margin-bottom: 8px;
+    color: var(--intro-gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.intro-screen .intro-heading {
+    margin: 0;
+    color: var(--intro-maroon);
+    font-family: "Great Vibes", cursive;
+    font-size: clamp(42px, 10vw, 64px);
+    font-weight: 400;
+}
+
+.intro-screen .intro-subtitle {
+    margin: 5px 0 22px;
+    color: #805b55;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+/* SCROLL AREA */
+.intro-screen .scroll-scene {
+    position: relative;
+    width: min(100%, 360px);
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 0 12px;
+}
+
+.intro-screen .scroll-decoration {
+    position: absolute;
+    inset: 12px 0;
+    border: 1px solid #bd945455;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.intro-screen .scroll-roller {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: 19px;
+    box-sizing: border-box;
+    border: 2px solid #a97942;
+    border-radius: 20px;
+    pointer-events: auto;
+    background: linear-gradient(
+        180deg,
+        #f7dfaa,
+        #b9874e 45%,
+        #f3d49a
+    );
+    box-shadow: 0 4px 9px #693b3025;
+}
+
+.intro-screen .scroll-roller-top {
+    margin-bottom: -2px;
+}
+
+/* PULL-DOWN PAPER */
+.intro-screen .scroll-paper {
+    position: relative;
+    height: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    background:
+        radial-gradient(ellipse at 10% 10%, #f8e1d7, transparent 55%),
+        linear-gradient(135deg, #fffaf0, #f9e9d8);
+    border-left: 1px solid #c39b69;
+    border-right: 1px solid #c39b69;
+    transition:
+        height 1s ease,
+        max-height 1s ease,
+        opacity 0.7s ease;
+}
+
+.intro-screen .scroll-paper.is-open {
+    height: 590px;
+    max-height: 590px;
+    opacity: 1;
+}
+
+.intro-screen .scroll-paper-content {
+    min-height: 590px;
+    padding: 24px 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* GANESHA */
+.intro-screen .ganesha-image {
+    display: block;
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 auto 8px;
+    filter: drop-shadow(0 4px 5px #8a573333);
+}
+
+.intro-screen .ganesha-blessing {
+    margin: 0 0 12px;
+    color: var(--intro-maroon);
+    font-family: "Noto Serif Devanagari", serif;
+    font-size: 17px;
+}
+
+.intro-screen .intro-ornament {
+    margin: 8px 0;
+    color: var(--intro-gold);
+    font-size: 22px;
+    letter-spacing: 5px;
+}
+
+.intro-screen .invitation-label {
+    margin: 4px 0;
+    color: #a17a48;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.intro-screen .intro-invitation-text {
+    margin: 5px 0 12px;
+    color: #79504b;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 19px;
+}
+
+/* COUPLE NAMES */
+.intro-screen .intro-couple-names {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: var(--intro-maroon);
+    font-family: "Great Vibes", cursive;
+    font-size: clamp(37px, 9vw, 49px);
+    line-height: 1.15;
+}
+
+.intro-screen .intro-wedding-date {
+    margin: 13px 0 3px;
+    color: var(--intro-maroon);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 19px;
+    letter-spacing: 2px;
+}
+
+.intro-screen .intro-wedding-time {
+    margin: 0;
+    color: #88634f;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+/* OPEN INVITATION BUTTON */
+.intro-screen .open-invitation-button {
+    margin-top: 15px;
+    padding: 11px 25px;
+    border: 1px solid var(--intro-gold);
+    border-radius: 30px;
+    color: #fffaf2;
+    background: var(--intro-maroon);
+    font-family: inherit;
+    font-size: 11px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.intro-screen .open-invitation-button:hover {
+    background: var(--intro-deep);
+    transform: translateY(-2px);
+}
+
+/* BOTTOM PULL HANDLE */
+.intro-screen .scroll-roller-bottom {
+    margin-top: -2px;
+    cursor: grab;
+    touch-action: none;
+}
+
+.intro-screen .roller-handle {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    width: 24px;
+    height: 24px;
+    border: 2px solid #a97942;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f7dfaa, #bd9454);
+    transform: translateX(-50%);
+    box-shadow: 0 3px 7px #693b3030;
+}
+
+.intro-screen .pull-instruction {
+    margin: 30px 0 0;
+    color: #916b5c;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.intro-screen .intro-footer-text {
+    margin: 18px 0 0;
+    color: #a17a65;
+    font-family: "Cormorant Garamond", serif;
+    font-size: 15px;
+    font-style: italic;
+}
+
+/* MOBILE */
+@media (max-width: 480px) {
+    .intro-screen {
+        padding: 18px 12px;
+    }
+
+    .intro-screen .intro-subtitle {
+        margin-bottom: 18px;
+        font-size: 15px;
+    }
+
+    .intro-screen .scroll-scene {
+        width: min(100%, 330px);
+    }
+
+    .intro-screen .scroll-paper.is-open {
+        height: 700px;
+        max-height: 700px;
+    }
+
+    .intro-screen .scroll-paper-content {
+        min-height: 700px;
+        padding: 18px 12px;
+        box-sizing: border-box;
+    }
+
+    .intro-screen .ganesha-image {
+        width: 85px;
+        height: 85px;
+    }
+
+    .intro-screen .pull-instruction {
+        margin-top: 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .intro-screen *,
+    .intro-screen *::before,
+    .intro-screen *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
